@@ -1,0 +1,14 @@
+
+> aks-one-ci@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 552ms
+
+○ Compiling / ...
+ GET / 200 in 5.6s (next.js: 4.8s, application-code: 716ms)
+ GET / 200 in 161ms (next.js: 5ms, application-code: 156ms)
+ GET / 200 in 122ms (next.js: 4ms, application-code: 118ms)
+✓ Compiled in 102ms
