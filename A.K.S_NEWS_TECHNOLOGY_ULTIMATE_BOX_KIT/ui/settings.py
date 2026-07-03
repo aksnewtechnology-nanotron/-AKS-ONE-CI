@@ -1,0 +1,1 @@
+# Copyright © 2026 AKS ONE CI\n# Licensed under Apache License 2.0\nimport customtkinter as ctk\nclass SettingsFrame(ctk.CTkFrame):\n    def __init__(self, master, **kwargs):\n        super().__init__(master, **kwargs)\n        ctk.CTkLabel(self, text="Settings Module").pack()
