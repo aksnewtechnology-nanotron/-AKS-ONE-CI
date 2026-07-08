@@ -1,0 +1,61 @@
+/*
+ * Copyright © 2026 AKS ONE CI
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ */
+
+@import "tailwindcss";
+
+@theme {
+  --color-aks-red: #FF0000;
+  --color-aks-yellow: #FFFF00;
+  --color-aks-orange: #FF8C00;
+  --color-aks-green: #008000;
+  --color-aks-blue: #0000FF;
+  --color-aks-white: #FFFFFF;
+  --color-aks-dark-grey: #333333;
+  --color-aks-black: #1A1A1A;
+  --color-aks-sidebar: #2B2B2B;
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-poppins);
+
+  --radius-aks: 0.75rem;
+}
+
+@layer base {
+  h1 {
+    @apply font-display font-bold text-[40px] md:text-[48px] leading-tight;
+  }
+  h2 {
+    @apply font-display font-semibold text-[32px] leading-snug;
+  }
+  h3 {
+    @apply font-display font-medium text-[24px] leading-normal;
+  }
+  body {
+    @apply font-sans text-[16px] bg-aks-white text-aks-dark-grey antialiased;
+  }
+
+  /* Additional text styles from requirements */
+  .text-body-secondary {
+    @apply text-[14px];
+  }
+  .text-body-small {
+    @apply text-[12px] font-medium;
+  }
+
+  button, .btn {
+    @apply font-display rounded-aks transition-all duration-200;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-aks shadow-sm overflow-hidden;
+  }
+}
