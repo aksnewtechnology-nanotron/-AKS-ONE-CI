@@ -1,0 +1,480 @@
+[2026-08-12 17:20:37,116] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_database.db
+[2026-08-12 17:20:37,120] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:20:37,120] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:20:37,124] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:20:37,128] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:20:37,131] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:20:37,135] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:20:37,139] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:20:37,142] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:20:37,146] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:20:37,149] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:20:37,152] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:20:37,155] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:20:37,159] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:20:37,162] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:20:37,165] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:20:37,169] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:20:37,172] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:20:37,176] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:20:37,181] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:20:37,181] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:20:37,181] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:22:05,892] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:22:05,897] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:22:05,897] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:22:05,902] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:22:05,908] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:22:05,912] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:22:05,917] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:22:05,922] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:22:05,927] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:22:05,932] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:22:05,937] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:22:05,942] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:22:05,947] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:22:05,952] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:22:05,956] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:22:05,962] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:22:05,967] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:22:05,972] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:22:05,977] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:22:05,983] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:22:05,983] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:22:05,985] [INFO] [policy.py:70] - [SCRUBBED] Log message contained reference to sensitive keyword 'key'
+[2026-08-12 17:22:05,985] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:22:05,986] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:22:05,989] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:22:05,989] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:22:05,994] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:22:05,998] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:22:06,003] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:22:06,007] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:22:06,012] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:22:06,017] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:22:06,022] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:22:06,026] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:22:06,031] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:22:06,035] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:22:06,040] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:22:06,044] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:22:06,048] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:22:06,052] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:22:06,057] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:22:06,061] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:22:06,067] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:22:06,067] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:22:06,067] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command sfc under Linux sandbox.
+[2026-08-12 17:22:06,078] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:22:06,078] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:22:06,081] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:22:06,081] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:22:06,086] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:22:06,090] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:22:06,094] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:22:06,098] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:22:06,102] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:22:06,106] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:22:06,110] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:22:06,115] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:22:06,119] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:22:06,123] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:22:06,127] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:22:06,131] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:22:06,135] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:22:06,139] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:22:06,143] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:22:06,148] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:22:06,153] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:22:06,153] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:22:06,154] [WARNING] [command_runner.py:34] - [SCRUBBED] Log message contained reference to sensitive keyword 'key'
+[2026-08-12 17:22:06,154] [WARNING] [command_runner.py:42] - [SCRUBBED] Log message contained reference to sensitive keyword 'token'
+[2026-08-12 17:22:06,154] [WARNING] [command_runner.py:42] - [SCRUBBED] Log message contained reference to sensitive keyword 'token'
+[2026-08-12 17:22:06,154] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:22:06,154] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:22:06,157] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:22:06,157] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:22:06,162] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:22:06,166] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:22:06,170] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:22:06,174] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:22:06,178] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:22:06,183] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:22:06,187] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:22:06,191] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:22:06,196] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:22:06,200] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:22:06,204] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:22:06,208] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:22:06,212] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:22:06,217] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:22:06,221] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:22:06,226] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:22:06,232] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:22:06,232] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:22:06,232] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:23:27,966] [INFO] [translator.py:39] - Loaded translations for language 'fr' successfully.
+[2026-08-12 17:23:27,966] [INFO] [translator.py:39] - Loaded translations for language 'en' successfully.
+[2026-08-12 17:25:00,144] [INFO] [command_runner.py:62] - Executing command: adb --version
+[2026-08-12 17:25:00,425] [INFO] [command_runner.py:62] - Executing command: fastboot --version
+[2026-08-12 17:25:00,502] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command adb under Linux sandbox.
+[2026-08-12 17:25:00,514] [INFO] [diagnostic_service.py:59] - Executing cleanup procedure
+[2026-08-12 17:25:00,621] [INFO] [network_service.py:19] - Pinging host 127.0.0.1
+[2026-08-12 17:25:00,622] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command ping under Linux sandbox.
+[2026-08-12 17:27:06,268] [INFO] [wifi_manager_service.py:43] - Capability not supported for Huawei at 192.168.8.1: Reboot non disponible pour ce modèle/API
+[2026-08-12 17:31:59,076] [INFO] [translator.py:39] - Loaded translations for language 'fr' successfully.
+[2026-08-12 17:33:36,213] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:33:36,219] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:33:36,219] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:33:36,227] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:33:36,235] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:33:36,243] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:33:36,249] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:33:36,255] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:33:36,261] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:33:36,269] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:33:36,275] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:33:36,282] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:33:36,288] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:33:36,297] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:33:36,305] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:33:36,313] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:33:36,320] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:33:36,326] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:33:36,333] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:33:36,344] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:33:36,344] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:33:36,347] [INFO] [backup_manager.py:28] - Creating a backup file at /app/backups/test_save.AKSBACKUP
+[2026-08-12 17:33:36,356] [INFO] [backup_manager.py:66] - Backup successfully written.
+[2026-08-12 17:33:36,362] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:33:36,363] [INFO] [backup_manager.py:119] - Database successfully restored from backup.
+[2026-08-12 17:33:36,363] [INFO] [connection.py:22] - Initializing connection to SQLite database at /app/database.db
+[2026-08-12 17:33:36,365] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:33:36,366] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:33:36,371] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:33:36,371] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:33:36,378] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:33:36,385] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:33:36,391] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:33:36,398] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:33:36,405] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:33:36,412] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:33:36,419] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:33:36,426] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:33:36,433] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:33:36,440] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:33:36,447] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:33:36,453] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:33:36,461] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:33:36,469] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:33:36,476] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:33:36,483] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:33:36,493] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:33:36,494] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:33:36,496] [INFO] [report_generator.py:98] - Generating CSV export at test_export.csv
+[2026-08-12 17:33:36,497] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:33:36,498] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:33:36,503] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:33:36,503] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:33:36,511] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:33:36,518] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:33:36,526] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:33:36,533] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:33:36,541] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:33:36,549] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:33:36,556] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:33:36,564] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:33:36,573] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:33:36,580] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:33:36,588] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:33:36,595] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:33:36,603] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:33:36,612] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:33:36,620] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:33:36,628] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:33:36,640] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:33:36,640] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:33:36,641] [INFO] [report_generator.py:22] - Generating PDF intervention report at test_report.pdf
+[2026-08-12 17:33:36,653] [INFO] [report_generator.py:86] - PDF intervention report built successfully.
+[2026-08-12 17:33:36,653] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:34:52,522] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:34:52,525] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:34:52,526] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:34:52,530] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:34:52,534] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:34:52,539] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:34:52,543] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:34:52,548] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:34:52,552] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:34:52,557] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:34:52,561] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:34:52,565] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:34:52,570] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:34:52,574] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:34:52,579] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:34:52,583] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:34:52,587] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:34:52,591] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:34:52,596] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:34:52,602] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:34:52,602] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:34:52,604] [INFO] [backup_manager.py:41] - Creating a backup file at /app/backups/test_save.AKSBACKUP
+[2026-08-12 17:34:52,616] [INFO] [backup_manager.py:80] - Backup successfully written.
+[2026-08-12 17:34:52,621] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:34:52,621] [INFO] [backup_manager.py:133] - Database successfully restored from backup.
+[2026-08-12 17:34:52,622] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:34:52,622] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:34:52,623] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:34:52,626] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:34:52,626] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:34:52,631] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:34:52,635] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:34:52,639] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:34:52,644] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:34:52,648] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:34:52,653] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:34:52,657] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:34:52,662] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:34:52,666] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:34:52,670] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:34:52,674] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:34:52,677] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:34:52,682] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:34:52,686] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:34:52,691] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:34:52,695] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:34:52,701] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:34:52,702] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:34:52,703] [INFO] [report_generator.py:98] - Generating CSV export at test_export.csv
+[2026-08-12 17:34:52,703] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:34:52,704] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:34:52,707] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:34:52,707] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:34:52,711] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:34:52,715] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:34:52,719] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:34:52,724] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:34:52,728] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:34:52,732] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:34:52,735] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:34:52,739] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:34:52,743] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:34:52,746] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:34:52,749] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:34:52,753] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:34:52,756] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:34:52,759] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:34:52,762] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:34:52,765] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:34:52,770] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:34:52,770] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:34:52,770] [INFO] [report_generator.py:22] - Generating PDF intervention report at test_report.pdf
+[2026-08-12 17:34:52,777] [INFO] [report_generator.py:86] - PDF intervention report built successfully.
+[2026-08-12 17:34:52,777] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:36:01,824] [WARNING] [emergency_service.py:18] - EMERGENCY: Request to block network adapters received.
+[2026-08-12 17:36:01,824] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command netsh under Linux sandbox.
+[2026-08-12 17:36:01,835] [ERROR] [plugin_manager.py:36] - [SCRUBBED] Log message contained reference to sensitive keyword 'key'
+[2026-08-12 17:36:01,836] [INFO] [plugin_manager.py:39] - Plugin manifest validated successfully: AKS Optimizer Extra v1.2.0
+[2026-08-12 17:38:30,539] [INFO] [translator.py:39] - Loaded translations for language 'fr' successfully.
+[2026-08-12 17:38:30,560] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:38:30,564] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:30,565] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:30,570] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:30,575] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:30,579] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:30,584] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:30,588] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:30,592] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:30,595] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:30,600] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:30,604] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:30,608] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:30,614] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:30,620] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:30,624] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:30,630] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:30,635] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:30,640] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:30,648] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:30,648] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:30,650] [INFO] [backup_manager.py:41] - Creating a backup file at /app/backups/test_save.AKSBACKUP
+[2026-08-12 17:38:30,655] [INFO] [backup_manager.py:80] - Backup successfully written.
+[2026-08-12 17:38:30,659] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:30,660] [INFO] [backup_manager.py:133] - Database successfully restored from backup.
+[2026-08-12 17:38:30,661] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:38:30,661] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:30,664] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:38:30,667] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:30,667] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:30,672] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:30,679] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:30,684] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:30,689] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:30,694] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:30,700] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:30,705] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:30,711] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:30,716] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:30,722] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:30,728] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:30,733] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:30,738] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:30,743] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:30,749] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:30,754] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:30,761] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:30,762] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:30,762] [INFO] [report_generator.py:98] - Generating CSV export at test_export.csv
+[2026-08-12 17:38:30,762] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:30,765] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_crm_rep.db
+[2026-08-12 17:38:30,769] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:30,769] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:30,774] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:30,779] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:30,785] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:30,790] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:30,796] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:30,802] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:30,807] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:30,814] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:30,819] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:30,825] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:30,831] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:30,836] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:30,842] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:30,847] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:30,852] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:30,858] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:30,866] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:30,866] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:30,866] [INFO] [report_generator.py:22] - Generating PDF intervention report at test_report.pdf
+[2026-08-12 17:38:30,876] [INFO] [report_generator.py:86] - PDF intervention report built successfully.
+[2026-08-12 17:38:30,877] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:30,880] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_database.db
+[2026-08-12 17:38:30,884] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:30,884] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:30,890] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:30,896] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:30,901] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:30,907] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:30,912] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:30,917] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:30,922] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:30,928] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:30,933] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:30,938] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:30,943] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:30,949] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:30,955] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:30,960] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:30,966] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:30,971] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:30,980] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:30,980] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:30,981] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:30,983] [INFO] [translator.py:39] - Loaded translations for language 'fr' successfully.
+[2026-08-12 17:38:30,984] [INFO] [translator.py:39] - Loaded translations for language 'en' successfully.
+[2026-08-12 17:38:30,989] [WARNING] [emergency_service.py:18] - EMERGENCY: Request to block network adapters received.
+[2026-08-12 17:38:30,990] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command netsh under Linux sandbox.
+[2026-08-12 17:38:31,005] [ERROR] [plugin_manager.py:36] - [SCRUBBED] Log message contained reference to sensitive keyword 'key'
+[2026-08-12 17:38:31,007] [INFO] [plugin_manager.py:39] - Plugin manifest validated successfully: AKS Optimizer Extra v1.2.0
+[2026-08-12 17:38:31,010] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:38:31,013] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:31,014] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:31,019] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:31,025] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:31,031] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:31,037] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:31,042] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:31,049] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:31,054] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:31,059] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:31,066] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:31,072] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:31,077] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:31,083] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:31,090] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:31,096] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:31,102] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:31,108] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:31,117] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:31,117] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:31,119] [INFO] [policy.py:70] - [SCRUBBED] Log message contained reference to sensitive keyword 'key'
+[2026-08-12 17:38:31,119] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:31,122] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:38:31,125] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:31,125] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:31,131] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:31,137] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:31,142] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:31,148] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:31,154] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:31,160] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:31,166] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:31,172] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:31,177] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:31,181] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:31,185] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:31,189] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:31,193] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:31,198] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:31,203] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:31,208] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:31,214] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:31,214] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:31,214] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command sfc under Linux sandbox.
+[2026-08-12 17:38:31,225] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:31,227] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:38:31,230] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:31,231] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:31,235] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:31,240] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:31,244] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:31,249] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:31,253] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:31,257] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:31,262] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:31,266] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:31,271] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:31,276] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:31,280] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:31,285] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:31,289] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:31,294] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:31,298] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:31,303] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:31,309] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:31,309] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:31,310] [WARNING] [command_runner.py:34] - [SCRUBBED] Log message contained reference to sensitive keyword 'key'
+[2026-08-12 17:38:31,310] [WARNING] [command_runner.py:42] - [SCRUBBED] Log message contained reference to sensitive keyword 'token'
+[2026-08-12 17:38:31,310] [WARNING] [command_runner.py:42] - [SCRUBBED] Log message contained reference to sensitive keyword 'token'
+[2026-08-12 17:38:31,310] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:31,312] [INFO] [connection.py:22] - Initializing connection to SQLite database at test_sec_sys.db
+[2026-08-12 17:38:31,316] [INFO] [migrations.py:248] - Database schema version is at level: 0
+[2026-08-12 17:38:31,316] [INFO] [migrations.py:255] - Applying database migration version 1
+[2026-08-12 17:38:31,320] [INFO] [migrations.py:255] - Applying database migration version 2
+[2026-08-12 17:38:31,326] [INFO] [migrations.py:255] - Applying database migration version 3
+[2026-08-12 17:38:31,331] [INFO] [migrations.py:255] - Applying database migration version 4
+[2026-08-12 17:38:31,335] [INFO] [migrations.py:255] - Applying database migration version 5
+[2026-08-12 17:38:31,340] [INFO] [migrations.py:255] - Applying database migration version 6
+[2026-08-12 17:38:31,344] [INFO] [migrations.py:255] - Applying database migration version 7
+[2026-08-12 17:38:31,349] [INFO] [migrations.py:255] - Applying database migration version 8
+[2026-08-12 17:38:31,353] [INFO] [migrations.py:255] - Applying database migration version 9
+[2026-08-12 17:38:31,359] [INFO] [migrations.py:255] - Applying database migration version 10
+[2026-08-12 17:38:31,363] [INFO] [migrations.py:255] - Applying database migration version 11
+[2026-08-12 17:38:31,370] [INFO] [migrations.py:255] - Applying database migration version 12
+[2026-08-12 17:38:31,374] [INFO] [migrations.py:255] - Applying database migration version 13
+[2026-08-12 17:38:31,379] [INFO] [migrations.py:255] - Applying database migration version 14
+[2026-08-12 17:38:31,383] [INFO] [migrations.py:255] - Applying database migration version 15
+[2026-08-12 17:38:31,388] [INFO] [migrations.py:255] - Applying database migration version 16
+[2026-08-12 17:38:31,393] [INFO] [migrations.py:255] - Applying database migration version 17
+[2026-08-12 17:38:31,400] [INFO] [migrations.py:279] - Created default administrator account 'admin'
+[2026-08-12 17:38:31,400] [INFO] [migrations.py:281] - Database schema migrations successfully completed.
+[2026-08-12 17:38:31,400] [INFO] [connection.py:35] - Closing database connection
+[2026-08-12 17:38:31,403] [INFO] [command_runner.py:62] - Executing command: adb --version
+[2026-08-12 17:38:31,407] [INFO] [command_runner.py:62] - Executing command: fastboot --version
+[2026-08-12 17:38:31,412] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command adb under Linux sandbox.
+[2026-08-12 17:38:31,424] [INFO] [diagnostic_service.py:59] - Executing cleanup procedure
+[2026-08-12 17:38:31,530] [INFO] [network_service.py:19] - Pinging host 127.0.0.1
+[2026-08-12 17:38:31,531] [INFO] [command_runner.py:87] - [SIMULATION] Mocking execution of command ping under Linux sandbox.
+[2026-08-12 17:38:31,543] [INFO] [wifi_manager_service.py:43] - Capability not supported for Huawei at 192.168.8.1: Reboot non disponible pour ce modèle/API
