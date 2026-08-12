@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+database.db
+test_*.db
+test_report.pdf
+test_export.csv
+test_save.AKSBACKUP

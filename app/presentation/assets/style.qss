@@ -1,0 +1,90 @@
+/*
+ * Copyright © 2026 AKS ONE CI. All rights reserved.
+ * Licensed under the Apache License 2.0.
+ *
+ * Official branding palette style rules for AKS Ultimate Box.
+ */
+
+QMainWindow {
+    background-color: #1A1A1A;
+}
+
+QWidget {
+    color: #FFFFFF;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+/* Sidebar Custom Widget Style */
+QFrame#SidebarFrame {
+    background-color: #2B2B2B;
+    border-right: 1px solid #333333;
+}
+
+QLabel#SidebarTitle {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    color: #FF8C00; /* Orange logo accent */
+}
+
+QLabel#SidebarSubtitle {
+    font-size: 10px;
+    color: #888888;
+}
+
+QPushButton {
+    background-color: #333333;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #FF8C00; /* Brand Orange */
+    border-color: #FF8C00;
+    color: #1A1A1A;
+}
+
+QPushButton:pressed {
+    background-color: #FF0000; /* Brand Red */
+    border-color: #FF0000;
+    color: #FFFFFF;
+}
+
+/* Card layout widget */
+QFrame#MetricCard {
+    background-color: #2B2B2B;
+    border: 1px solid #333333;
+    border-radius: 6px;
+}
+
+QLabel#MetricValue {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #008000; /* Brand Green */
+}
+
+QLineEdit {
+    background-color: #2B2B2B;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 6px;
+    color: #FFFFFF;
+}
+
+QTableWidget {
+    background-color: #2B2B2B;
+    gridline-color: #333333;
+    border: 1px solid #333333;
+}
+
+QHeaderView::section {
+    background-color: #333333;
+    color: #FFFFFF;
+    padding: 6px;
+    border: 1px solid #2B2B2B;
+}
